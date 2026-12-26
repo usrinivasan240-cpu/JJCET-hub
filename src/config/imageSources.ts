@@ -22,6 +22,7 @@ export const imageSources = {
   ediiLogo: "/images/edii-logo.png",
   itntLogo: "/images/itnt-logo.png",
   ciiLogo: "/images/cii-logo.jpg",
+  iicLogo: "/images/iic-logo.png",
 
   // ---- Campus / hero ----
   heroCampus: "/images/jjcet-campus-01.jpg",

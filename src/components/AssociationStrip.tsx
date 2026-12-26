@@ -55,6 +55,13 @@ const PARTNERS: readonly Partner[] = [
     title: "Confederation of Indian Industry",
     height: 56,
   },
+  {
+    src: imageSources.iicLogo,
+    alt: "Institution's Innovation Council (IIC) — Ministry of HRD Initiative — official logo",
+    label: "IIC",
+    title: "Institution's Innovation Council (IIC) — Ministry of HRD Initiative",
+    height: 56,
+  },
 ];
 
 export default function AssociationStrip() {

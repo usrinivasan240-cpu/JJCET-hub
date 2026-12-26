@@ -12,6 +12,7 @@ if a supplied filename differs, update ONLY that mapping file).
 - `edii-logo.png` — EDII-TN
 - `itnt-logo.png` — iTNT (Tamilnadu Technology Hub)
 - `cii-logo.jpg` — CII (Confederation of Indian Industry)
+- `iic-logo.png` — Institution's Innovation Council (IIC)
 
 ## Campus / hero
 - `jjcet-campus-01.jpg` — main hero campus photograph (garden + blocks + sky)

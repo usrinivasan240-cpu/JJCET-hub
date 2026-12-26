@@ -216,7 +216,7 @@ a { color: inherit; }
   border-color: #f3c87e;
   box-shadow: var(--shadow-s);
 }
-.logo-slot--partner img { max-width: 74px; width: auto; object-fit: contain; }
+.logo-slot--partner img { max-width: 86px; width: auto; object-fit: contain; }
 .logo-fallback {
   border: 1.5px dashed #b9c6da;
   border-radius: 10px;
