@@ -231,7 +231,10 @@ a { color: inherit; }
   line-height: 1.4;
 }
 .brand__divider { width: 1px; align-self: stretch; background: var(--line); }
-.brand__title { flex: 1; min-width: 0; }
+.brand__title { flex: 1; min-width: 0; display: flex; align-items: center; gap: clamp(10px, 1.2vw, 16px); }
+.brand__title-text { flex: 1; min-width: 0; }
+.brand__stif { flex-shrink: 0; }
+.brand__stif img { height: clamp(50px, 5vw, 72px); width: auto; }
 .brand__title h1 {
   margin: 0;
   font-size: clamp(14px, 1.8vw, 32px);
@@ -241,7 +244,7 @@ a { color: inherit; }
   letter-spacing: -0.01em;
   white-space: nowrap; /* keep the full name on one line in the header */
 }
-@media (max-width: 760px) {
+@media (max-width: 740px) {
   /* Narrow screens: allow wrapping instead of overflowing the header */
   .brand__title h1 { white-space: normal; font-size: clamp(17px, 4.6vw, 24px); line-height: 1.2; }
 }
