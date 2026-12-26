@@ -151,9 +151,10 @@ a { color: inherit; }
   justify-content: space-between;
   gap: 16px;
   width: 100%;
-  max-width: var(--container);
-  margin: 0 auto;
-  padding: 5px 28px;
+  box-sizing: border-box;
+  max-width: none; /* aligns with the full-length brand header + nav */
+  margin: 0;
+  padding: 5px clamp(16px, 3vw, 44px);
 }
 .topbar__left { display: flex; align-items: center; gap: 20px; min-width: 0; flex-wrap: wrap; }
 .topbar__item { display: inline-flex; align-items: center; gap: 7px; text-decoration: none; white-space: nowrap; }
@@ -171,7 +172,11 @@ a { color: inherit; }
 }
 @media (max-width: 560px) {
   .topbar__item--phone2 { display: none; }
-  .topbar__inner { padding: 5px 14px; }
+}
+/* Same left/right gutter as the brand header and page container on mobile */
+@media (max-width: 640px) {
+  .topbar__inner { padding: 5px 18px; }
+  .nav__inner { padding: 0 18px; }
 }
 
 /* ---------- Brand header ---------- */
@@ -323,9 +328,11 @@ a { color: inherit; }
   align-items: center;
   justify-content: space-between;
   gap: 18px;
-  max-width: var(--container);
-  margin: 0 auto;
-  padding: 0 28px;
+  width: 100%;
+  box-sizing: border-box;
+  max-width: none; /* aligns with the full-length brand header + top bar */
+  margin: 0;
+  padding: 0 clamp(16px, 3vw, 44px);
   height: 62px;
 }
 .nav__links { display: flex; align-items: center; gap: 2px; height: 100%; }
@@ -427,7 +434,7 @@ a { color: inherit; }
     display: block;
     border-top: 1px solid var(--line);
     background: #fff;
-    padding: 10px 18px 18px;
+    padding: 10px clamp(16px, 3vw, 44px) 18px;
   }
   .nav__mobile > div > a {
     display: flex;
