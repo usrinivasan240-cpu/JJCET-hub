@@ -24,15 +24,6 @@ export const imageSources = {
   aicteLogo: "/images/aicte-logo.png",
   ediiLogo: "/images/edii-logo.png",
 
-  // ---- Accreditation strip (full-length row directly under the header) ----
-  ugcLogo: "/images/ugc-logo.png",
-  annaUniversityLogo: "/images/anna-university-logo.png",
-  iso9001Logo: "/images/iso-9001-logo.png",
-  cyberSecurityLogo: "/images/cyber-security-logo.png",
-  excellence30Logo: "/images/30-years-excellence.png",
-  ecCouncilLogo: "/images/ec-council-logo.png",
-  career360Logo: "/images/career360-aaa-logo.png",
-
   // ---- Campus / hero ----
   heroCampus: "/images/jjcet-campus-01.jpg",
   campusGarden: "/images/jjcet-campus-02.jpg",

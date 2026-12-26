@@ -243,30 +243,6 @@ a { color: inherit; }
   letter-spacing: .02em;
 }
 .brand__title .assoc { color: var(--orange-600); font-weight: 800; }
-.brand__right {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 8px;
-  flex-shrink: 0;
-  text-align: center;
-}
-.brand__right small {
-  display: block;
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: .14em;
-  text-transform: uppercase;
-  color: var(--muted);
-  margin-bottom: 0;
-}
-.brand__partners {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-}
 /* MSME ministry name shown across three lines inside its partner card */
 .logo-slot--msme { flex-direction: column; gap: 4px; padding-top: 8px; padding-bottom: 8px; }
 .partner-msme-name {
@@ -278,16 +254,6 @@ a { color: inherit; }
   text-transform: none;
   letter-spacing: 0;
 }
-@media (max-width: 1180px) {
-  .brand__right {
-    width: 100%;
-    align-items: flex-start;
-    text-align: left;
-    border-top: 1px solid var(--line);
-    padding-top: 12px;
-  }
-  .brand__partners { justify-content: flex-start; }
-}
 @media (max-width: 1024px) {
   .brand__divider { display: none; }
   .brand__inner { flex-wrap: wrap; }
@@ -295,41 +261,49 @@ a { color: inherit; }
 }
 @media (max-width: 640px) {
   .brand__inner { padding: 14px 18px; gap: 14px; }
-  .brand__right { width: 100%; justify-content: flex-start; border-top: 1px solid var(--line); padding-top: 12px; }
   .logo-slot--partner { min-height: 46px; padding: 4px 8px; }
   .logo-slot--partner img { max-width: 60px; }
 }
 
-/* ---------- Accreditation strip (full-length row under the header) ---------- */
-.accred {
+/* ---------- "In Association with" strip (full-length row under the header) ---------- */
+.assoc-strip {
   width: 100%;
+  box-sizing: border-box;
   background: #fff;
   border-bottom: 1px solid var(--line);
+  padding: 12px clamp(16px, 3vw, 44px);
 }
-.accred__inner {
+.assoc-strip__inner {
   width: 100%;
   box-sizing: border-box;
   display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: clamp(14px, 2.5vw, 40px);
+}
+.assoc-strip__label {
+  display: block;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.assoc-strip__logos {
+  display: flex;
+  flex: 1;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 14px clamp(16px, 2.5vw, 44px);
-  padding: 14px clamp(16px, 3vw, 44px);
+  gap: 12px clamp(12px, 2vw, 28px);
+  min-width: 0;
 }
-.accred__item {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 68px;
-}
-.accred__item img { width: auto; object-fit: contain; display: block; }
-.accred__item .logo-fallback { padding: 8px 12px; font-size: 10px; }
-@media (max-width: 1180px) {
-  .accred__inner { justify-content: center; gap: 14px clamp(18px, 3vw, 36px); }
-}
-@media (max-width: 640px) {
-  .accred__inner { padding: 12px 16px; gap: 12px 18px; }
-  .accred__item { min-height: 56px; }
+.assoc-strip__logos .logo-slot--partner { min-height: 60px; }
+.assoc-strip__logos .logo-fallback { padding: 8px 12px; font-size: 10px; }
+@media (max-width: 900px) {
+  .assoc-strip__inner { justify-content: center; }
+  .assoc-strip__logos { justify-content: center; }
 }
 
 /* ---------- Navigation ---------- */
