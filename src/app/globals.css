@@ -196,7 +196,7 @@ a { color: inherit; }
   margin: 0;
 }
 .brand__left { display: flex; align-items: center; gap: clamp(14px, 2vw, 26px); min-width: 0; flex: 1; }
-.brand__logos { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+.brand__logos { display: flex; align-items: center; gap: clamp(12px, 1.4vw, 20px); flex-shrink: 0; }
 .logo-slot {
   display: flex; align-items: center; justify-content: center;
   background: #fff;
