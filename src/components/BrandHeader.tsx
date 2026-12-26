@@ -26,7 +26,7 @@ export default function BrandHeader() {
             <JjcetLogos />
             <div className="brand__divider" aria-hidden="true" />
             <div className="brand__title">
-              <h1>JJCET <span>Sowdambikaa</span><br />Technology Incubation Foundation</h1>
+              <h1>JJCET <span>Sowdambikaa</span> Technology Incubation Foundation</h1>
               <p><span className="assoc">Section 8 Company</span> – A Pre-Incubation Center sanctioned by StartupTN</p>
             </div>
           </div>
