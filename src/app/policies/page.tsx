@@ -12,7 +12,6 @@ const policies = [
   "Terms & Conditions",
   "Pre-Incubation Policy",
   "Intellectual Property Policy",
-  "Code of Conduct",
 ];
 
 export default function PoliciesPage() {
