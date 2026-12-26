@@ -13,7 +13,7 @@
 
 export const imageSources = {
   // ---- Official logos (do not modify / redraw — use supplied files) ----
-  jjcetLogo: "/images/jjcet-logo.png",
+  jjcetLogo: "/images/jjcet-logo.jpeg",
   jjcetStifLogo: "/images/jjcet-stif-logo.png",
 
   // ---- "In Association with" partner / regulator logos ----

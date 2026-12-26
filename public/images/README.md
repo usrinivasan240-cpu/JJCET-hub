@@ -5,7 +5,7 @@ Drop the **supplied official files** here using these exact filenames
 if a supplied filename differs, update ONLY that mapping file).
 
 ## Logos (do not modify / redraw)
-- `jjcet-logo.png` — J.J. College of Engineering and Technology logo
+- `jjcet-logo.jpeg` — J.J. College of Engineering and Technology logo
 - `jjcet-stif-logo.png` — JJCET-STIF logo
 - `startuptn-logo.png` — StartupTN logo
 - `msme-logo.png` — Ministry of MSME
