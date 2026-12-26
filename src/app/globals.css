@@ -184,19 +184,21 @@ a { color: inherit; }
   align-items: center;
   justify-content: space-between;
   gap: 28px;
-  padding: 20px 28px;
-  max-width: var(--container);
-  margin: 0 auto;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 18px clamp(16px, 3vw, 44px);
+  max-width: none; /* full-length header, edge to edge */
+  margin: 0;
 }
-.brand__left { display: flex; align-items: center; gap: 18px; min-width: 0; }
-.brand__logos { display: flex; align-items: center; gap: 14px; flex-shrink: 0; }
+.brand__left { display: flex; align-items: center; gap: clamp(14px, 2vw, 26px); min-width: 0; }
+.brand__logos { display: flex; align-items: center; gap: clamp(12px, 1.6vw, 22px); flex-shrink: 0; }
 .logo-slot {
   display: flex; align-items: center; justify-content: center;
   background: #fff;
 }
 .logo-slot img { object-fit: contain; display: block; }
-.logo-slot--jjcet img { height: 74px; width: auto; }
-.logo-slot--stif img { height: 74px; width: auto; }
+.logo-slot--jjcet img { height: clamp(64px, 7vw, 98px); width: auto; }
+.logo-slot--stif img { height: clamp(56px, 6vw, 84px); width: auto; }
 .logo-slot--partner {
   background: #fff;
   border: 1px solid var(--line);
@@ -226,16 +228,16 @@ a { color: inherit; }
 .brand__divider { width: 1px; align-self: stretch; background: var(--line); }
 .brand__title h1 {
   margin: 0;
-  font-size: clamp(17px, 2vw, 24px);
-  line-height: 1.2;
+  font-size: clamp(18px, 2.3vw, 31px);
+  line-height: 1.18;
   font-weight: 800;
   color: var(--navy-900);
   letter-spacing: -0.01em;
 }
 .brand__title h1 span { color: var(--blue-700); }
 .brand__title p {
-  margin: 5px 0 0;
-  font-size: 12.5px;
+  margin: 6px 0 0;
+  font-size: clamp(12px, 1.1vw, 15px);
   font-weight: 600;
   color: var(--muted);
   letter-spacing: .02em;
@@ -289,13 +291,45 @@ a { color: inherit; }
 @media (max-width: 1024px) {
   .brand__divider { display: none; }
   .brand__inner { flex-wrap: wrap; }
+  .brand__left { flex-wrap: wrap; }
 }
 @media (max-width: 640px) {
   .brand__inner { padding: 14px 18px; gap: 14px; }
-  .logo-slot--jjcet img, .logo-slot--stif img { height: 56px; }
   .brand__right { width: 100%; justify-content: flex-start; border-top: 1px solid var(--line); padding-top: 12px; }
   .logo-slot--partner { min-height: 46px; padding: 4px 8px; }
   .logo-slot--partner img { max-width: 60px; }
+}
+
+/* ---------- Accreditation strip (full-length row under the header) ---------- */
+.accred {
+  width: 100%;
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+}
+.accred__inner {
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px clamp(16px, 2.5vw, 44px);
+  padding: 14px clamp(16px, 3vw, 44px);
+}
+.accred__item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 68px;
+}
+.accred__item img { width: auto; object-fit: contain; display: block; }
+.accred__item .logo-fallback { padding: 8px 12px; font-size: 10px; }
+@media (max-width: 1180px) {
+  .accred__inner { justify-content: center; gap: 14px clamp(18px, 3vw, 36px); }
+}
+@media (max-width: 640px) {
+  .accred__inner { padding: 12px 16px; gap: 12px 18px; }
+  .accred__item { min-height: 56px; }
 }
 
 /* ---------- Navigation ---------- */

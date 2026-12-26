@@ -8,6 +8,20 @@ if a supplied filename differs, update ONLY that mapping file).
 - `jjcet-logo.png` — J.J. College of Engineering and Technology logo
 - `jjcet-stif-logo.png` — JJCET-STIF logo
 - `startuptn-logo.png` — StartupTN logo
+- `nba-logo.png` — NBA (already used in the header + accreditation strip)
+- `naac-logo.png` — NAAC
+- `aicte-logo.png` — AICTE
+- `msme-logo.png` — Ministry of MSME
+- `edii-logo.png` — EDII-TN
+
+## Accreditation strip (row directly under the header)
+- `ugc-logo.png` — University Grants Commission
+- `anna-university-logo.png` — Anna University
+- `iso-9001-logo.png` — ISO 9001:2015 certified badge
+- `cyber-security-logo.png` — National Cyber Security Standards badge
+- `30-years-excellence.png` — 30 Years of Excellence badge
+- `ec-council-logo.png` — EC-Council
+- `career360-aaa-logo.png` — Career360 AAA rating badge
 
 ## Campus / hero
 - `jjcet-campus-01.jpg` — main hero campus photograph (garden + blocks + sky)
