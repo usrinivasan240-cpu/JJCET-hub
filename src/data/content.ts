@@ -264,7 +264,6 @@ export const navLinks = [
   { href: "/programs", label: "Achievements & Announcements" },
   { href: "/startups", label: "Startups" },
   { href: "/gallery", label: "Event Gallery" },
-  { href: "/resources", label: "Resources" },
   { href: "/policies", label: "Policies" },
   { href: "/contact", label: "Contact" }
 ] as const;
