@@ -190,8 +190,8 @@ a { color: inherit; }
   max-width: none; /* full-length header, edge to edge */
   margin: 0;
 }
-.brand__left { display: flex; align-items: center; gap: clamp(14px, 2vw, 26px); min-width: 0; }
-.brand__logos { display: flex; align-items: center; gap: clamp(12px, 1.6vw, 22px); flex-shrink: 0; }
+.brand__left { display: flex; align-items: center; gap: clamp(14px, 2vw, 26px); min-width: 0; flex: 1; }
+.brand__logos { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
 .logo-slot {
   display: flex; align-items: center; justify-content: center;
   background: #fff;
@@ -226,6 +226,7 @@ a { color: inherit; }
   line-height: 1.4;
 }
 .brand__divider { width: 1px; align-self: stretch; background: var(--line); }
+.brand__title { flex: 1; min-width: 0; }
 .brand__title h1 {
   margin: 0;
   font-size: clamp(18px, 2.3vw, 31px);

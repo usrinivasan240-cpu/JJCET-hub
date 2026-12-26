@@ -8,11 +8,10 @@ if a supplied filename differs, update ONLY that mapping file).
 - `jjcet-logo.png` — J.J. College of Engineering and Technology logo
 - `jjcet-stif-logo.png` — JJCET-STIF logo
 - `startuptn-logo.png` — StartupTN logo
-- `nba-logo.png` — NBA
-- `naac-logo.png` — NAAC
-- `aicte-logo.png` — AICTE
 - `msme-logo.png` — Ministry of MSME
 - `edii-logo.png` — EDII-TN
+- `itnt-logo.png` — iTNT (Tamilnadu Technology Hub)
+- `cii-logo.jpg` — CII (Confederation of Indian Industry)
 
 ## Campus / hero
 - `jjcet-campus-01.jpg` — main hero campus photograph (garden + blocks + sky)

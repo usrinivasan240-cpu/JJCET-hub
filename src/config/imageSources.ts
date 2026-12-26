@@ -19,10 +19,9 @@ export const imageSources = {
   // ---- "In Association with" partner / regulator logos ----
   startupTNLogo: "/images/startuptn-logo.png",
   msmeLogo: "/images/msme-logo.png",
-  nbaLogo: "/images/nba-logo.png",
-  naacLogo: "/images/naac-logo.png",
-  aicteLogo: "/images/aicte-logo.png",
   ediiLogo: "/images/edii-logo.png",
+  itntLogo: "/images/itnt-logo.png",
+  ciiLogo: "/images/cii-logo.jpg",
 
   // ---- Campus / hero ----
   heroCampus: "/images/jjcet-campus-01.jpg",
