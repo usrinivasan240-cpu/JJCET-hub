@@ -22,7 +22,6 @@ export default function Footer() {
             <li><Link href="/about">About</Link></li>
             <li><Link href="/about#focus-areas">Focus Areas</Link></li>
             <li><Link href="/about#infrastructure">Infrastructure</Link></li>
-            <li><Link href="/pre-incubation">Pre-Incubation</Link></li>
             <li><Link href="/startups">Startups</Link></li>
             <li><Link href="/programs">Events</Link></li>
             <li><Link href="/resources">Resources</Link></li>

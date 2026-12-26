@@ -261,7 +261,6 @@ export const navLinks = [
       { href: "/about#infrastructure", label: "Infrastructure" }
     ],
   },
-  { href: "/pre-incubation", label: "Pre-Incubation" },
   { href: "/programs", label: "Achievements & Announcements" },
   { href: "/startups", label: "Startups" },
   { href: "/gallery", label: "Event Gallery" },
