@@ -19,10 +19,6 @@ const policies: Policy[] = [
     meta: "Version 2.0 · July 2026 · PDF",
     href: "/policies/jjcet-startup-incubation-entrepreneurship-policy-ver-2-july-2026.pdf",
   },
-  { name: "Privacy Policy" },
-  { name: "Terms & Conditions" },
-  { name: "Pre-Incubation Policy" },
-  { name: "Intellectual Property Policy" },
 ];
 
 export default function PoliciesPage() {
